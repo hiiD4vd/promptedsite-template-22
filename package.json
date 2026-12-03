@@ -1,27 +1,40 @@
 {
-  "name": "promptedsite-template-22",
+  "name": "monument-studio",
   "private": true,
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "tsc && vite build",
-    "preview": "vite preview"
+    "dev": "vite --host 127.0.0.1 --port 8080 --strictPort",
+    "build": "tsc --noEmit && vite build && node tools/source-fingerprint.mjs --record-build",
+    "deploy": "node tools/deploy-cloudflare.mjs",
+    "preview": "vite preview --host 127.0.0.1",
+    "check:release": "node tools/check-release.mjs",
+    "test:visual": "node tools/visual-compare.mjs",
+    "format": "prettier --write src tools vite.config.ts",
+    "test:interactions": "node tools/check-interactions.mjs",
+    "check:source": "node tools/check-source.mjs"
   },
   "dependencies": {
-    "gsap": "^3.12.5",
-    "lenis": "^1.1.18",
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1",
-    "three": "^0.169.0"
+    "@theatre/core": "0.7.2",
+    "gsap": "3.15.0",
+    "immutable": "5.1.9",
+    "lenis": "1.3.27",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "0.183.0"
   },
   "devDependencies": {
-    "@types/node": "^22.7.5",
-    "@types/react": "^18.3.11",
-    "@types/react-dom": "^18.3.0",
-    "@types/three": "^0.169.0",
-    "@vitejs/plugin-react": "^4.3.2",
-    "typescript": "^5.6.3",
-    "vite": "^5.4.8"
+    "@playwright/test": "^1.56.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.183.1",
+    "@vitejs/plugin-react": "^5.2.0",
+    "pixelmatch": "^7.1.0",
+    "pngjs": "^7.0.0",
+    "prettier": "^3.6.0",
+    "typescript": "^5.9.0",
+    "vite": "^7.1.0",
+    "wrangler": "^4.123.0"
   }
 }
