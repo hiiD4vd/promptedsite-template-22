@@ -1,0 +1,6 @@
+#include <default_pars>
+#include <default_frag_pars>
+varying vec2 vUv;varying vec3 vPosition;varying vec3 vWorldNormal;varying vec3 vViewPosition;varying vec3 vNormal;varying vec4 vWorldPosition;uniform float uTime;uniform float uRadius;uniform vec2 uResolution;uniform bool uColorGradient;uniform vec3 uColor1;uniform vec3 uColor2;uniform vec2 uGradientRamp;uniform sampler2D tNoise;uniform vec2 uNoiseScale;uniform float uNoiseStrength;uniform bool uNoiseGradient;uniform vec2 uNoiseGradientRamp;void main(){vec2 screenUV=gl_FragCoord.xy/uResolution.xy;vec3 color=uColor1;if(uColorGradient){float gradientFactor=smoothstep(uGradientRamp.x,uGradientRamp.y,vWorldPosition.y/uRadius);color=mix(color,uColor2,gradientFactor);}gl_FragColor=vec4(color,1.0);vec3 noise=texture2D(tNoise,(vUv-0.5)*uNoiseScale+0.5).rgb;float noiseStrength=1.00;if(uNoiseGradient){noiseStrength=smoothstep(uNoiseGradientRamp.x,uNoiseGradientRamp.y,vWorldPosition.y/uRadius);}gl_FragColor.rgb=blendOverlay(gl_FragColor.rgb,noise,noiseStrength*uNoiseStrength);
+#include <tonemapping_fragment>
+#include <colorspace_fragment>
+}
