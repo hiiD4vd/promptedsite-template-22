@@ -1,0 +1,113 @@
+.button-demo[data-scope-modal] {
+  box-shadow: 2px 2px 2px #00000026;
+}
+.button-modal[data-scope-demo-button] {
+  transform-origin: 1.5rem center;
+}
+.button-modal .square[data-scope-demo-button] {
+  background-color: #fff;
+  color: #e76051;
+}
+.button-modal:hover .square[data-scope-demo-button] {
+  background-color: #e76051;
+  color: #fff;
+}
+.button-paper[data-scope-faq-button],
+.button-paper[data-scope-paper-button] {
+  box-shadow: 2px 2px 2px #00000026;
+}
+.paper[data-scope-letter] {
+  background-image: url(/images/pricing-1.jpg);
+  border: 1px solid rgba(66, 66, 66, 0.3);
+  box-shadow: 4px -2px #0000001a;
+}
+.content[data-scope-pricing] {
+  background-image: url(/images/pricing.jpg);
+}
+.tab[data-scope-pricing] {
+  filter: drop-shadow(6px 6px 0 rgba(0, 0, 0, 0.1));
+}
+.card[data-scope-pricing] {
+  background-repeat: repeat;
+  box-shadow: 4px 4px #0000001a;
+  padding: 3.125rem 2.5rem;
+}
+@media (min-width: 1080px) {
+  .card[data-scope-pricing] {
+    padding: 3.125rem 3.5rem 5rem;
+  }
+}
+.card--white[data-scope-pricing] {
+  background-image: url(/images/pricing-1.jpg);
+}
+.card--red[data-scope-pricing] {
+  background-image: url(/images/pricing-2.jpg);
+}
+@media (min-width: 1080px) {
+  .card--red[data-scope-pricing] {
+    padding: 5.875rem 2.5rem 8rem;
+  }
+}
+.card--blue[data-scope-pricing] {
+  background-image: url(/images/pricing-3.jpg);
+}
+.list li[data-scope-pricing] {
+  border-bottom: 1px dashed #a7a7a7;
+  padding: 0.5rem 0 0.5rem 1.5rem;
+  position: relative;
+}
+.list li[data-scope-pricing]:before {
+  background-image: url(/images/tick.png);
+  background-repeat: no-repeat;
+  background-size: contain;
+  content: '';
+  display: inline-block;
+  height: 1rem;
+  left: 0;
+  margin-right: 0.25rem;
+  position: absolute;
+  top: 0.4rem;
+  width: 1rem;
+}
+.list--left li[data-scope-pricing] {
+  padding-left: 0.5rem;
+}
+.list--left li[data-scope-pricing]:before {
+  content: none;
+}
+.list--light li[data-scope-pricing] {
+  border-bottom: 1px dashed rgba(234, 223, 201, 0.4);
+}
+.list--light li[data-scope-pricing]:before {
+  background-image: url(/images/tick-light.png);
+}
+.emph[data-scope-pricing] {
+  text-decoration-line: underline;
+  text-decoration-style: dotted;
+  -webkit-text-decoration-skip: ink;
+  text-decoration-color: #e76051;
+  text-decoration-skip-ink: auto;
+  text-decoration-thickness: 7.5%;
+  text-underline-offset: 11.5%;
+  text-underline-position: from-font;
+}
+.content[data-scope-faq] {
+  background-image: url(/images/faqs.jpg);
+  box-shadow: 6px 6px #0000001a;
+}
+.tab[data-scope-faq] {
+  filter: drop-shadow(6px 6px 0 rgba(0, 0, 0, 0.1));
+}
+.accordion-button[data-scope-faq] {
+  align-items: center;
+  aspect-ratio: 16/15;
+  background: #e5d6bc;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  justify-content: center;
+  width: 2rem;
+}
+[aria-expanded='true'] .accordion-button svg[data-scope-faq] {
+  rotate: 180deg;
+}
