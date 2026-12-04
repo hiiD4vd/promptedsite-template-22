@@ -1,0 +1,5 @@
+#include <default_pars>
+#include <default_frag_pars>
+varying vec2 vUv;varying vec3 vNormal;varying vec3 vWorldPosition;uniform bool uDevCameraActive;uniform sampler2D tLightMap;uniform vec3 uBaseColor;uniform vec3 uBaseColor2;uniform vec3 uBaseColor3;uniform vec3 uSize;uniform sampler2D tNoise;uniform vec2 uNoiseScale;uniform float uNoiseIntensity;uniform bool uNoiseGradient;uniform vec2 uNoiseGradientRamp;void main(){gl_FragColor=vec4(normalize(vNormal.xyz),1.);float lightMapColor=texture2D(tLightMap,vUv).r;vec3 color=uBaseColor;color=mix(color,uBaseColor2,smoothstep(0.49,0.5,lightMapColor));color=mix(color,uBaseColor3,smoothstep(0.9,0.91,lightMapColor));gl_FragColor.rgb=color;vec3 noise=texture2D(tNoise,(vUv-0.5)*uNoiseScale+0.5).rgb;float noiseStrength=1.00;if(uNoiseGradient){noiseStrength=smoothstep(uNoiseGradientRamp.x,uNoiseGradientRamp.y,vWorldPosition.y/uSize.y);}gl_FragColor.rgb=blendOverlay(gl_FragColor.rgb,noise,noiseStrength*uNoiseIntensity);
+#include <colorspace_fragment>
+}

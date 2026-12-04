@@ -1,0 +1,1 @@
+uniform float uProgress;uniform float uStagger;varying float vDiff;float textAnimation(float bound,float index,float stagger){return(bound*stagger)*(index)+bound;}

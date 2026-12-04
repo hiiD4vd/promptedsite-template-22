@@ -1,0 +1,2 @@
+#include <default_pars>
+varying vec2 vUv;varying vec3 vNormal;varying vec3 vWorldPosition;void main(){vUv=uv;vec4 transformedPosition=vec4(position,1.0);vec3 objectNormal=vec3(normal);vNormal=normalMatrix*objectNormal;vec4 worldPosition=modelMatrix*transformedPosition;vWorldPosition=worldPosition.xyz;vec4 mvPosition=viewMatrix*worldPosition;gl_Position=projectionMatrix*mvPosition;}
