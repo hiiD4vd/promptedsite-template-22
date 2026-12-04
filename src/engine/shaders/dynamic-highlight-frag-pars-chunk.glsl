@@ -1,0 +1,1 @@
+uniform vec3 uLightPos;uniform vec3 uLightColor;uniform vec3 uAmbient;uniform float uExtraSpecularStrength;uniform float uShininess;
