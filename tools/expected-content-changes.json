@@ -1,0 +1,20 @@
+{
+  "reason": "Finish the previously requested Monument Studio rebranding; remove legacy product claims and the old SVG wordmark.",
+  "replacements": {
+    "$59.99+ / team / month": "$0 / free collection",
+    "Everything in Lifetime": "34 free motion prompts",
+    "Pooled team usage": "Video previews for every prompt",
+    "Member, permissions and billing management": "Sign in to copy and build in your AI editor",
+    "Multiplayer collaboration": "Customize prompts for your project",
+    "Join waitlist": "Browse prompts",
+    "Everything in Free": "Premium prompt source code",
+    "Built for personal and commercial projects": "Editable layouts for your own projects",
+    "Source Included-level security and controls": "Build in your preferred AI coding tool",
+    "34 free prompts are ready to copy. Lifetime unlocks the full catalog.": "Sign in to copy 34 free prompts. Lifetime unlocks the full catalog."
+  },
+  "footerWordmark": "Monument Studio",
+  "faqAnswers": "Existing product copy retained with the new Monument Studio brand name.",
+  "footerLinks": "External product and legal links disabled pending the new domain.",
+  "faqCallToAction": "Browse prompts",
+  "demoMedia": "All five demo areas are empty. Previous videos moved to artifacts/backups/previous-demo-media and excluded from the published assets."
+}
